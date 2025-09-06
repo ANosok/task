@@ -31,7 +31,7 @@ namespace работы_для_gita
             double b = double.Parse(Y.Text);
             double c = double.Parse(Z.Text);
             double x = double.Parse(B.Text);
-            double otvet = b+Math.Sqrt(Math.Pow(x, 2)+4*a*c)/2*a - Math.Pow(a,3) * c + Math.Pow(b,-2);
+            double otvet = (b+Math.Sqrt(Math.Pow(x, 2)+4*a*c))/2*a - Math.Pow(a,3) * c + Math.Pow(b,-2);
             otvetlabel.Content = otvet;
         }
     }
