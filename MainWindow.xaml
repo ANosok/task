@@ -7,6 +7,12 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
+        <TextBox x:Name="X" Margin="162,10,162,366"/>
+        <TextBox x:Name="Y" Margin="162,73,162,303"/>
+        <TextBox x:Name="Z" Margin="162,136,162,240"/>
+        <TextBox x:Name="B" Margin="162,199,162,177"/>
+        <Button Content="нажми" x:Name="resh" Click="Reshi_primer" Margin="272,269,272,102"/>
+        <Label Margin="10,332,10,1" x:Name="otvetlabel"/>
         
     </Grid>
 </Window>
